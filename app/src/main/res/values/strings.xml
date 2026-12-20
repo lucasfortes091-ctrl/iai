@@ -1,0 +1,108 @@
+<resources>
+    <string name="app_name">Magnos IAI</string>
+    <string name="app_subtitle">Inteligência Artificial Internacional</string>
+
+    <!-- Navigation -->
+    <string name="nav_chat">Chat</string>
+    <string name="nav_translator">Tradutor</string>
+    <string name="nav_vision">Visão</string>
+    <string name="nav_briefing">Briefing</string>
+
+    <!-- Top bar & Settings -->
+    <string name="action_new_chat">Nova conversa</string>
+    <string name="action_settings">Preferências</string>
+    <string name="action_retry">Tentar novamente</string>
+    <string name="action_copy">Copiar</string>
+    <string name="action_clear">Limpar</string>
+    <string name="copied_feedback">Copiado para a área de transferência</string>
+
+    <!-- Firebase / Engine Status -->
+    <string name="status_engine_ready">Motor Magnos Ativo</string>
+    <string name="status_engine_unprovisioned">Firebase não provisionado</string>
+    <string name="banner_firebase_missing_title">Provisionamento Firebase pendente</string>
+    <string name="banner_firebase_missing_body">O arquivo google-services.json ainda não foi provisionado para este projeto. Conclua a configuração do Firebase AI Logic para ativar respostas ao vivo do Gemini.</string>
+
+    <!-- Chat Screen -->
+    <string name="hero_badge">IAI • REDE NEURAL GLOBAL</string>
+    <string name="hero_title">Olá, eu sou a Magnos</string>
+    <string name="hero_description">Sua inteligência artificial internacional para raciocínio estratégico, tradução cultural e análise multimodal em tempo real.</string>
+    <string name="hero_image_cd">Ilustração do globo neural internacional da Magnos IAI</string>
+    <string name="chat_input_hint">Pergunte em qualquer idioma…</string>
+    <string name="chat_send_cd">Enviar mensagem</string>
+    <string name="chat_attach_photo_cd">Anexar imagem da galeria</string>
+    <string name="chat_remove_photo_cd">Remover imagem anexada</string>
+    <string name="chat_streaming_label">Magnos está sintetizando…</string>
+    <string name="chat_mode_label">Modo de Inteligência</string>
+    <string name="chat_lang_label">Idioma</string>
+
+    <!-- Personas -->
+    <string name="persona_global">Global Core</string>
+    <string name="persona_diplomacy">Diplomacia</string>
+    <string name="persona_executive">Executivo &amp; Tech</string>
+    <string name="persona_polyglot">Tutor Poliglota</string>
+
+    <!-- Quick Prompts -->
+    <string name="quick_prompt_1_title">Análise Geopolítica</string>
+    <string name="quick_prompt_1_body">Resuma os principais vetores de inovação tecnológica entre América Latina, Europa e Ásia-Pacífico hoje.</string>
+    <string name="quick_prompt_2_title">Etiqueta Internacional</string>
+    <string name="quick_prompt_2_body">Quais cuidados culturais e de etiqueta devo seguir em uma reunião executiva no Japão e na Alemanha?</string>
+    <string name="quick_prompt_3_title">Arquitetura Escalável</string>
+    <string name="quick_prompt_3_body">Projete uma estratégia multilíngue para lançar um produto digital global em 5 continentes.</string>
+    <string name="quick_prompt_4_title">Imersão Poliglota</string>
+    <string name="quick_prompt_4_body">Crie um diálogo prático de negócios em inglês, espanhol e francês com notas culturais.</string>
+
+    <!-- Translator Screen -->
+    <string name="translator_title">Tradutor Internacional</string>
+    <string name="translator_subtitle">Tradução contextual com nuances diplomáticas e fonética.</string>
+    <string name="translator_source_label">Origem</string>
+    <string name="translator_target_label">Destino</string>
+    <string name="translator_swap_cd">Inverter idiomas</string>
+    <string name="translator_tone_label">Tom da tradução</string>
+    <string name="translator_input_hint">Digite ou cole o texto para traduzir…</string>
+    <string name="translator_action">Traduzir com Magnos</string>
+    <string name="translator_result_title">Tradução Principal</string>
+    <string name="translator_pronunciation_title">Guia de Pronúncia</string>
+    <string name="translator_cultural_title">Contexto Cultural &amp; Nuance</string>
+    <string name="translator_alternatives_title">Alternativas Idiomáticas</string>
+    <string name="translator_empty_title">Pronto para conectar idiomas</string>
+    <string name="translator_empty_body">Escolha os idiomas, defina o tom e receba uma tradução natural com explicação cultural.</string>
+
+    <!-- Vision Screen -->
+    <string name="vision_title">Visão Multimodal</string>
+    <string name="vision_subtitle">Envie documentos, placas, cardápios ou cenas para análise instantânea.</string>
+    <string name="vision_pick_photo">Selecionar Imagem</string>
+    <string name="vision_change_photo">Trocar Imagem</string>
+    <string name="vision_selected_cd">Imagem selecionada para análise visual</string>
+    <string name="vision_prompt_hint">O que você quer descobrir sobre esta imagem?</string>
+    <string name="vision_analyze_action">Analisar Imagem</string>
+    <string name="vision_preset_explain">Identificar &amp; Explicar</string>
+    <string name="vision_preset_ocr">Extrair &amp; Traduzir Texto</string>
+    <string name="vision_preset_culture">Contexto Cultural &amp; Técnico</string>
+    <string name="vision_empty_title">Nenhuma imagem selecionada</string>
+    <string name="vision_empty_body">Use o seletor seguro do Android para analisar fotos, textos estrangeiros ou gráficos sem conceder permissões amplas.</string>
+
+    <!-- Briefing Screen -->
+    <string name="briefing_title">Briefing Global</string>
+    <string name="briefing_subtitle">Sínteses estratégicas estruturadas por região e setor.</string>
+    <string name="briefing_topic_hint">Tema ou região personalizada (ex: Energia limpa na UE)…</string>
+    <string name="briefing_generate_action">Gerar Briefing</string>
+    <string name="briefing_summary_title">Resumo Executivo</string>
+    <string name="briefing_takeaways_title">Pontos-Chave</string>
+    <string name="briefing_regional_title">Impacto Internacional</string>
+    <string name="briefing_action_title">Recomendação Estratégica</string>
+    <string name="briefing_empty_title">Central de Inteligência Internacional</string>
+    <string name="briefing_empty_body">Selecione um eixo temático acima ou digite um tópico para gerar um relatório executivo estruturado.</string>
+
+    <!-- Settings Dialog -->
+    <string name="settings_title">Preferências da Magnos</string>
+    <string name="settings_dark_mode">Modo Obsidiana (Escuro)</string>
+    <string name="settings_dark_mode_desc">Interface de alto contraste com brilho ciano e dourado</string>
+    <string name="settings_default_lang">Idioma padrão de resposta</string>
+    <string name="settings_engine_info">Motor de IA</string>
+    <string name="settings_close">Fechar</string>
+
+    <!-- Errors -->
+    <string name="error_empty_response">O modelo retornou uma resposta vazia. Tente reformular sua solicitação.</string>
+    <string name="error_timeout">A solicitação expirou após a tentativa alternativa. Verifique sua conexão e tente novamente.</string>
+    <string name="error_image_load">Não foi possível carregar a imagem selecionada.</string>
+</resources>
